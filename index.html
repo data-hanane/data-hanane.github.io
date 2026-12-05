@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio de Hanane Mouftaou, étudiante en Master Data &amp; IA et développeuse Full-Stack. Recherche un stage à partir de janvier 2027.">
+<meta property="og:title" content="Hanane Mouftaou · Portfolio Data &amp; IA">
+<meta property="og:description" content="Développement Full-Stack, API REST, data et IA générative. Stage à partir de janvier 2027.">
+<meta property="og:type" content="website">
+<title>Hanane MOUFTAOU · Portfolio Data & IA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#faf6f1;--surface:#fff;--text:#2a2420;--muted:#6f655d;--accent:#c2562d;--accent2:#e9c9b8;--line:#e8dfd6;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16120f;--surface:#211b17;--text:#f3ebe3;--muted:#a89d93;--accent:#f08a5d;--accent2:#4a2f22;--line:#352c26;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16120f;--surface:#211b17;--text:#f3ebe3;--muted:#a89d93;--accent:#f08a5d;--accent2:#4a2f22;--line:#352c26;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-family:Fraunces,serif;font-weight:600;font-size:1.2rem;color:var(--accent);text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:.9rem;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+section{padding:80px 0}
+.eyebrow{color:var(--accent);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:28px}
+.hero{padding:90px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,8vw,5rem);margin-bottom:20px}
+.hero h1 span{color:var(--accent)}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:520px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tag{background:var(--accent2);color:var(--text);border-radius:99px;padding:4px 12px;font-size:.82rem;font-weight:500}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:12px 24px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.95rem;border:1.5px solid var(--accent);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--accent);color:#fff}
+.btn.s{color:var(--accent)}
+.avatar{aspect-ratio:1;border-radius:36% 64% 58% 42%/42% 40% 60% 58%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-family:Fraunces,serif;font-size:5rem;color:#fff;max-width:300px;width:100%;justify-self:center}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about p{color:var(--muted);margin:0 0 16px}
+blockquote{grid-column:1/-1;margin:0;padding:24px 28px;border-left:4px solid var(--accent);background:var(--surface);border-radius:0 16px 16px 0;font-family:Fraunces,serif;font-size:1.3rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px -12px rgba(0,0,0,.2)}
+.card h3{font-size:1.2rem;margin-bottom:14px;color:var(--accent)}
+.card .tag{background:var(--bg);border:1px solid var(--line)}
+.card .tags{margin:0}
+.card p{color:var(--muted);font-size:.95rem;margin:0 0 14px}
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.item{position:relative;padding:0 0 34px 30px}
+.item::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.date{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.item h3{font-size:1.3rem;margin:4px 0}
+.item b{color:var(--muted);font-weight:500;font-size:.95rem}
+.item p{color:var(--muted);margin:8px 0 0;max-width:680px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 0;font-size:.92rem;color:var(--muted);max-width:700px}.facts dt{font-weight:600;color:var(--text)}.facts dd{margin:0}.badge{display:inline-block;background:var(--accent2);border-radius:99px;padding:2px 10px;font-size:.75rem;font-weight:600;margin-left:8px;vertical-align:middle}.note{color:var(--muted);font-size:.85rem;font-style:italic}
+.feature{background:linear-gradient(135deg,var(--accent2),var(--surface));grid-column:1/-1}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.9rem;color:var(--muted)}
+.step b{display:block;color:var(--accent);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.edu{display:grid;gap:14px}
+.edu div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 24px}
+.edu h3{font-size:1.05rem}.edu span{color:var(--muted);font-size:.9rem}
+.contact{text-align:center;background:var(--surface);border-top:1px solid var(--line)}
+.contact p{color:var(--muted);max-width:520px;margin:0 auto 26px}
+footer{text-align:center;padding:28px;color:var(--muted);font-size:.85rem}
+@media(max-width:720px){.hero .wrap,.about{grid-template-columns:1fr}.avatar{max-width:180px;font-size:3.4rem;order:-1}section{padding:56px 0}}
+.demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.demo{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px}
+.demo h3{font-size:1.15rem;color:var(--accent);margin-bottom:6px}.demo .d{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.demo label{font-size:.85rem;color:var(--muted);display:block;margin:8px 0 4px}
+.demo input[type=text],.demo input[type=email],.demo select{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit}
+.demo input[type=range]{width:100%;accent-color:var(--accent)}
+.bar{display:grid;grid-template-columns:120px 1fr 40px;gap:8px;align-items:center;font-size:.85rem;margin:6px 0}.bar i{display:block;height:12px;border-radius:6px;background:var(--accent)}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit;cursor:pointer}.opt:hover{border-color:var(--accent)}
+.demo .btn{cursor:pointer;background:var(--accent);color:#fff;margin-top:10px;padding:9px 18px}
+pre.json{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:.78rem;overflow:auto;max-height:230px;margin:10px 0 0;white-space:pre-wrap}
+.warnd{font-size:.78rem;color:var(--muted);font-style:italic;margin-top:12px}
+
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0}
+.stats div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 20px;min-width:150px}
+.stats b{display:block;font-size:1.6rem;color:var(--accent);line-height:1.1}
+.stats span{font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">HM</a>
+<ul><li><a href="#apropos">À propos</a></li><li><a href="#competences">Compétences</a></li><li><a href="#experiences">Expériences</a></li><li><a href="#projets">Projets</a></li><li><a href="#demos">Démos</a></li><li><a href="#apprendre">Apprentissage</a></li><li><a href="#formation">Formation</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<div class="eyebrow">Portfolio · Data &amp; IA · Développement</div>
+<h1>Hanane <span>Mouftaou</span></h1>
+<p>Je transforme des besoins réels en applications web et en analyses de données. Étudiante en Master Data &amp; IA, je construis, je teste et j’apprends vite.</p>
+<div class="tags"><span class="tag">Full-Stack</span><span class="tag">Data</span><span class="tag">IA générative</span></div>
+<div class="stats"><div><b>+25 %</b><span>de contacts générés (GeomInnov)</span></div><div><b>4</b><span>expériences en entreprise</span></div><div><b>Jan. 2027</b><span>disponible pour un stage</span></div></div>
+<div class="btns"><a class="btn p" href="#experiences">Voir mes expériences</a><a class="btn s" href="#contact">Me contacter</a></div>
+</div>
+<div class="avatar" aria-hidden="true">HM</div>
+</div></header>
+
+<section id="apropos"><div class="wrap">
+<div class="eyebrow">01 / À propos</div>
+<h2>Relier la technique aux besoins métier.</h2>
+<div class="about">
+<div><p>Mon parcours associe développement logiciel, compréhension des besoins utilisateurs et découverte de l’analyse de données. J’aime transformer un besoin en solution structurée, de la réflexion à la réalisation.</p>
+<p>Mon intérêt pour le numérique est né d’une expérience personnelle : ayant été confrontée à une difficulté qui a longtemps affecté ma confiance en moi, j’ai souhaité imaginer une solution pour aider d’autres personnes dans une situation similaire.</p></div>
+<div><p>Cette idée m’a fait imaginer un site web pour présenter les vrais actifs à utiliser contre l’hyperpigmentation, afin d’éviter à d’autres personnes de tester n’importe quel produit, comme cela a été mon cas.</p>
+<p>Aujourd’hui, je sais créer ce site. Il me manque l’analyse : exploiter l’ensemble des données d’une marque comme Aroma-Zone pour déterminer les actifs qui fonctionnent vraiment. C’est ce besoin qui m’a menée vers la data et ma formation en Data &amp; IA.</p></div>
+<blockquote>« Partir d’un besoin réel, imaginer une solution, puis donner du sens aux données pour mieux agir. »</blockquote>
+</div></div></section>
+
+<section id="competences" style="background:var(--surface)"><div class="wrap">
+<div class="eyebrow">02 / Compétences</div>
+<h2>Un profil à la croisée de plusieurs domaines.</h2>
+<div class="grid3">
+<div class="card" style="background:var(--bg)"><h3>Data &amp; analyse</h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Nettoyage de données</span><span class="tag">Analyse exploratoire</span></div></div>
+<div class="card" style="background:var(--bg)"><h3>Développement</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Symfony</span><span class="tag">Python</span><span class="tag">Django</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">API REST</span></div></div>
+<div class="card" style="background:var(--bg)"><h3>Projet &amp; collaboration</h3><div class="tags"><span class="tag">Jira</span><span class="tag">Agile / Scrum</span><span class="tag">Recette fonctionnelle</span><span class="tag">Analyse des besoins</span><span class="tag">Git / GitHub</span><span class="tag">Documentation</span></div></div>
+</div></div></section>
+
+<section id="experiences"><div class="wrap">
+<div class="eyebrow">03 / Expériences</div>
+<h2>Des missions en entreprise, du besoin à la livraison.</h2>
+<div class="tl">
+<div class="item"><div class="date">Février – Mars 2026</div><h3>Assistante MOA</h3><b>IciCarteGrise</b><dl class="facts"><dt>Contexte</dt><dd>Refonte d’une application web associative.</dd><dt>Mon rôle</dt><dd>Recueil et analyse des besoins, définition des rôles utilisateurs, adaptation sous WordPress, recette fonctionnelle.</dd><dt>Outils</dt><dd>WordPress, Jira</dd></dl></div>
+<div class="item"><div class="date">Février – Mai 2025</div><h3>Développeuse Full-Stack &amp; assistante cheffe de projet digital</h3><b>GeomInnov</b><dl class="facts"><dt>Contexte</dt><dd>Les stands de présentation collectaient peu de contacts.</dd><dt>Mon rôle</dt><dd>J’ai identifié le besoin, proposé un quiz interactif accessible par QR code et développé l’application (cinq participants répondent en même temps à des questions différentes). Suivi Agile sous Jira.</dd><dt>Stack</dt><dd>React, Laravel ; ChatGPT comme assistant de développement</dd><dt>Résultat</dt><dd><b style="color:var(--accent)">+25 % de contacts générés</b> sur les stands.</dd></dl></div>
+<div class="item"><div class="date">Mars – Juillet 2024</div><h3>Stagiaire Data</h3><b>DataNutri</b><dl class="facts"><dt>Contexte</dt><dd>Étudier les compléments alimentaires utilisés en France.</dd><dt>Mon rôle</dt><dd>Collecte par web scraping, nettoyage et structuration, analyse, création de visualisations.</dd><dt>Stack</dt><dd>Python, SQL, visualisation de données</dd><dt>Résultat</dt><dd>Tendances d’utilisation mises en évidence.</dd></dl></div>
+<div class="item"><div class="date">2023 · CDD de 9 mois</div><h3>Développeuse Backend</h3><b>Iwajutech</b><dl class="facts"><dt>Contexte</dt><dd>Applications e-commerce et touristiques.</dd><dt>Mon rôle</dt><dd>API REST et endpoints, fonctionnalités de gestion des produits, hébergements et lieux touristiques, tests API avant déploiement, documentation pour les équipes frontend.</dd><dt>Stack</dt><dd>PHP, Laravel</dd></dl></div>
+<div class="item"><div class="date">Projet collectif</div><h3>Hackathon Intside</h3><b>Développement Full-Stack</b><dl class="facts"><dt>Mon rôle</dt><dd>API sous Django et documentation pour faciliter l’intégration côté frontend.</dd><dt>Stack</dt><dd>Django</dd></dl></div>
+</div>
+<p class="note">Ces missions ont été réalisées en entreprise : le code est confidentiel. Je peux en présenter le fonctionnement en entretien.</p>
+</div></section>
+
+<section id="projets" style="background:var(--surface)"><div class="wrap">
+<div class="eyebrow">04 / Projets</div>
+<h2>Mon projet personnel et mes réalisations.</h2>
+<div class="grid3">
+<div class="card feature"><div class="date">Projet personnel<span class="badge">Projet à venir</span></div><h3 style="margin:8px 0 12px;color:var(--text)">Vrais Actifs : quels actifs cosmétiques agissent vraiment contre l’hyperpigmentation ?</h3><p>Temps, argent, confiance en soi : j’ai testé des produits au hasard. Certains actifs d’Aroma-Zone ont fonctionné pour moi, et je veux vérifier avec les données ce qui est réellement efficace, pour éviter ce parcours à d’autres. Les avis clients montrent ce que les gens apprécient, pas ce qui est prouvé : je les croiserai avec des études scientifiques.</p>
+<div class="steps"><div class="step"><b>Le problème</b>Trop de produits, peu de preuves : on teste au hasard.</div><div class="step"><b>Les données</b>Actifs, compositions et avis d’une marque comme Aroma-Zone, croisés avec des études scientifiques.</div><div class="step"><b>L’analyse</b>Python, SQL et Power BI pour repérer les actifs les plus associés à de bons résultats.</div><div class="step"><b>Le site</b>Un site qui guide vers les bons actifs, avec l’IA pour exploiter les retours.</div></div>
+<div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Web scraping</span><span class="tag">IA</span></div></div>
+<div class="card"><div class="date">GeomInnov · 2025</div><h3>Quiz interactif par QR code</h3><p>Une application pour collecter plus de contacts sur les stands : +25 % de contacts générés.</p><div class="tags"><span class="tag">React</span><span class="tag">Laravel</span><span class="tag">Jira</span></div></div>
+<div class="card"><div class="date">DataNutri · 2024</div><h3>Analyse des compléments alimentaires</h3><p>Scraping, nettoyage et visualisation des produits utilisés en France.</p><div class="tags"><span class="tag">Scraping</span><span class="tag">Python</span><span class="tag">SQL</span></div></div>
+<div class="card"><div class="date">Iwajutech · 2023</div><h3>API REST e-commerce et tourisme</h3><p>Endpoints, gestion des produits et lieux, tests API et documentation pour le frontend.</p><div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">API REST</span></div></div>
+</div>
+<p class="note" style="margin-top:18px">Les projets d’entreprise sont confidentiels.</p>
+</div></section>
+
+<section id="demos"><div class="wrap">
+<div class="eyebrow">Démos interactives</div>
+<h2>Mes exercices d’apprentissage : trois démos à essayer.</h2>
+<p class="note" style="margin-bottom:22px">Je les ai construites pour m’entraîner sur des notions de mon parcours : analyse de données, collecte de contacts, API REST.</p>
+<div class="demos">
+
+<div class="demo"><h3>Analyse par actif</h3><p class="d">Filtre les produits selon le nombre d’avis minimum : la note moyenne pondérée change.</p>
+<label for="rg">Avis minimum par produit : <b id="rgv">0</b></label><input type="range" id="rg" min="0" max="200" step="10" value="0">
+<div id="bars"></div><p class="warnd">Données fictives pour la démonstration. Une note d’avis n’est pas une preuve d’efficacité.</p></div>
+
+<div class="demo"><h3>Quiz et collecte de contact</h3><p class="d">Une version simplifiée du principe du quiz par QR code : répondre, puis laisser son contact.</p>
+<div id="qz"></div><p class="warnd">Démo recréée pour le portfolio, ce n’est pas le code de GeomInnov. Aucune donnée n’est envoyée.</p></div>
+
+<div class="demo"><h3>Explorateur d’API REST</h3><p class="d">Choisis une requête et regarde le statut et la réponse JSON.</p>
+<label for="rt">Requête</label><select id="rt"><option>GET /api/produits</option><option>GET /api/produits/2</option><option>GET /api/produits?note_min=4</option><option>GET /api/produits/99</option></select>
+<button class="btn" id="go" type="button">Envoyer</button><pre class="json" id="out">Clique sur « Envoyer ».</pre><p class="warnd">Réponses simulées.</p></div>
+
+</div>
+</div></section>
+
+<section id="apprendre"><div class="wrap">
+<div class="eyebrow">Parcours d’apprentissage</div>
+<h2>Ce que je pratique déjà, et ce que je veux apprendre.</h2>
+<div class="grid3">
+<div class="card"><h3>Je pratique déjà</h3><p>Utilisé en entreprise ou en projet.</p><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PHP / Laravel</span><span class="tag">React</span><span class="tag">API REST</span><span class="tag">Pandas</span><span class="tag">Git</span></div></div>
+<div class="card"><h3>J’approfondis</h3><p>Ce que je développe pendant mon Master.</p><div class="tags"><span class="tag">IA générative</span><span class="tag">LLM</span><span class="tag">Power BI</span><span class="tag">Docker</span><span class="tag">Django</span></div></div>
+<div class="card"><h3>Mon objectif</h3><p>Rejoindre une équipe pour un stage à partir de janvier 2027, mettre en pratique ce que j’apprends sur des projets concrets et progresser auprès de professionnels.</p></div>
+</div>
+</div></section>
+
+<section id="formation"><div class="wrap">
+<div class="eyebrow">05 / Formation</div>
+<h2>Un socle informatique complété par une spécialisation Data &amp; IA.</h2>
+<div class="edu">
+<div><h3>Master Data &amp; IA · Sup de Vinci</h3><span>En cours · 2026–2028</span></div>
+<div><h3>Mastère Expert en Architecture &amp; Développement Logiciel · INGETIS Paris</h3><span>2024–2026 · Niveau 7 validé</span></div>
+<div><h3>Bachelor Concepteur / Développeur d’Applications · ECE Paris</h3><span>2023–2024</span></div>
+<div><h3>Licence Informatique, Réseaux &amp; Télécommunications · ESGIS, Cotonou (Bénin)</h3><span>2019–2022</span></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<div class="eyebrow">06 / Contact</div>
+<h2>Échangeons autour de vos projets.</h2>
+<p>Ouverte aux opportunités de stage à partir de janvier 2027, notamment en Data, analyse de données et développement.</p>
+<div class="btns" style="justify-content:center;margin-top:0"><a class="btn p" href="https://mail.google.com/mail/?view=cm&fs=1&to=mouftaouhanane@gmail.com&su=Prise%20de%20contact%20via%20votre%20portfolio" target="_blank" rel="noopener">Écrire via Gmail</a><button class="btn s" id="copier" type="button">Copier mon email</button><a class="btn s" href="https://www.linkedin.com/in/hanane-mouftaou/" target="_blank" rel="noopener">LinkedIn</a><a class="btn s" href="https://github.com/data-hanane" target="_blank" rel="noopener">GitHub</a></div>
+<p class="note" style="text-align:center;margin-top:16px">Mon email : <b>mouftaouhanane@gmail.com</b></p>
+</div></section>
+<footer>© 2026 Hanane MOUFTAOU · Portfolio professionnel · Data &amp; IA · Développement</footer>
+<script>
+// ============================================================
+// demos.js : le code des 3 démos du portfolio.
+// Lis-le de haut en bas : DONNÉES -> OUTILS -> DÉMO 1, 2, 3.
+// ============================================================
+
+// ---------- 1. DONNÉES (c'est ici que tu modifies tes contenus) ----------
+const produits = [
+  { actif: "niacinamide",     note: 4.3, avis: 120 },
+  { actif: "niacinamide",     note: 3.9, avis: 40 },
+  { actif: "vitamine C",      note: 4.1, avis: 150 },
+  { actif: "vitamine C",      note: 3.6, avis: 25 },
+  { actif: "acide azélaïque", note: 4.4, avis: 90 },
+  { actif: "arbutine",        note: 3.8, avis: 60 },
+  { actif: "arbutine",        note: 4.0, avis: 15 },
+  { actif: "acide kojique",   note: 3.7, avis: 80 },
+];
+
+const questions = [
+  { texte: "Quel outil Python sert à nettoyer et analyser des tableaux ?",
+    choix: ["Pandas", "Laravel", "Docker"], bonne: 0 },
+  { texte: "Que signifie API REST ?",
+    choix: ["Un langage de style", "Une interface qui échange des données via HTTP", "Une base de données"], bonne: 1 },
+  { texte: "Que fait le web scraping ?",
+    choix: ["Récupère des données de pages web", "Crée une image", "Chiffre un mot de passe"], bonne: 0 },
+];
+
+const catalogue = [
+  { id: 1, nom: "Sérum A", note: 4.3 },
+  { id: 2, nom: "Crème B", note: 3.8 },
+  { id: 3, nom: "Huile C", note: 4.5 },
+];
+
+// ---------- 2. OUTIL : créer un élément HTML en une ligne ----------
+// Exemple : creer("p", "Bonjour") fabrique <p>Bonjour</p>
+// On utilise textContent (et non innerHTML) : c'est plus sûr, le texte n'est jamais interprété comme du code.
+function creer(balise, texte, classe) {
+  const element = document.createElement(balise);
+  if (texte) element.textContent = texte;
+  if (classe) element.className = classe;
+  return element;
+}
+
+// ---------- 3. DÉMO 1 : analyse par actif ----------
+const curseur = document.getElementById("rg");
+const valeurCurseur = document.getElementById("rgv");
+const zoneBarres = document.getElementById("bars");
+
+// Calcule, pour chaque actif, la note moyenne PONDÉRÉE par le nombre d'avis.
+// Pondérée = un produit avec 150 avis compte plus qu'un produit avec 5 avis.
+function calculerMoyennes(avisMin) {
+  const groupes = {}; // ex : { "vitamine C": { somme: 700, total: 175 } }
+
+  for (const p of produits) {
+    if (p.avis < avisMin) continue; // on ignore les produits avec trop peu d'avis
+    if (!groupes[p.actif]) groupes[p.actif] = { somme: 0, total: 0 };
+    groupes[p.actif].somme += p.note * p.avis;
+    groupes[p.actif].total += p.avis;
+  }
+
+  // On transforme l'objet en liste triée de la meilleure à la moins bonne moyenne
+  return Object.entries(groupes)
+    .map(([actif, g]) => ({ actif: actif, moyenne: g.somme / g.total }))
+    .sort((a, b) => b.moyenne - a.moyenne);
+}
+
+function afficherBarres() {
+  const avisMin = Number(curseur.value);
+  valeurCurseur.textContent = avisMin;
+  zoneBarres.textContent = ""; // on vide l'ancien affichage
+
+  const resultats = calculerMoyennes(avisMin);
+  if (resultats.length === 0) {
+    zoneBarres.textContent = "Aucun produit avec autant d'avis.";
+    return;
+  }
+
+  for (const r of resultats) {
+    const ligne = creer("div", "", "bar");
+    const barre = creer("i");
+    barre.style.width = (r.moyenne / 5) * 100 + "%"; // note sur 5 -> pourcentage
+    const conteneur = creer("div");
+    conteneur.appendChild(barre);
+    ligne.append(creer("span", r.actif), conteneur, creer("span", r.moyenne.toFixed(2)));
+    zoneBarres.appendChild(ligne);
+  }
+}
+
+curseur.addEventListener("input", afficherBarres); // à chaque déplacement du curseur
+afficherBarres(); // premier affichage
+
+// ---------- 4. DÉMO 2 : quiz + collecte de contact ----------
+const zoneQuiz = document.getElementById("qz");
+let numero = 0;      // numéro de la question en cours
+let score = 0;       // nombre de bonnes réponses
+const contacts = []; // prénoms collectés (en mémoire seulement)
+
+function afficherQuestion() {
+  zoneQuiz.textContent = "";
+  if (numero >= questions.length) return afficherFormulaire();
+
+  const q = questions[numero];
+  zoneQuiz.appendChild(creer("b", "Question " + (numero + 1) + "/" + questions.length));
+  zoneQuiz.appendChild(creer("p", q.texte));
+
+  q.choix.forEach((texteChoix, index) => {
+    const bouton = creer("button", texteChoix, "opt");
+    bouton.type = "button";
+    bouton.addEventListener("click", () => {
+      if (index === q.bonne) score++;
+      numero++;
+      afficherQuestion(); // on passe à la suivante
+    });
+    zoneQuiz.appendChild(bouton);
+  });
+}
+
+function afficherFormulaire() {
+  zoneQuiz.textContent = "";
+  zoneQuiz.appendChild(creer("p", "Score : " + score + "/" + questions.length + ". Laisse ton prénom et ton email :"));
+
+  const prenom = creer("input"); prenom.type = "text";  prenom.placeholder = "Prénom";
+  const email  = creer("input"); email.type  = "email"; email.placeholder  = "Email";
+  email.style.marginTop = "8px";
+  const valider = creer("button", "Valider", "btn"); valider.type = "button";
+
+  valider.addEventListener("click", () => {
+    // On vérifie que les deux champs sont remplis ET que l'email contient un @
+    if (prenom.value.trim() === "" || !email.value.includes("@")) {
+      alert("Remplis ton prénom et un email valide.");
+      return;
+    }
+    contacts.push(prenom.value.trim());
+    afficherMerci();
+  });
+  zoneQuiz.append(prenom, email, valider);
+}
+
+function afficherMerci() {
+  zoneQuiz.textContent = "";
+  zoneQuiz.appendChild(creer("p", "Merci ! Contacts collectés dans cette démo : " + contacts.length + " (" + contacts.join(", ") + ")."));
+  const rejouer = creer("button", "Rejouer", "btn"); rejouer.type = "button";
+  rejouer.addEventListener("click", () => { numero = 0; score = 0; afficherQuestion(); });
+  zoneQuiz.appendChild(rejouer);
+}
+
+afficherQuestion();
+
+// ---------- 5. DÉMO 3 : explorateur d'API REST (simulé) ----------
+// Une vraie API répond avec un code HTTP (200 = OK, 404 = introuvable) et du JSON.
+// Ici on imite ce comportement avec la fonction repondre().
+function repondre(requete) {
+  const url = requete.split(" ")[1];              // "GET /api/produits/2" -> "/api/produits/2"
+  const [chemin, parametres] = url.split("?");    // sépare le chemin et les filtres
+  const morceaux = chemin.split("/");             // ["", "api", "produits", "2"]
+
+  if (morceaux[2] !== "produits") return { statut: 404, corps: { erreur: "Route inconnue" } };
+
+  if (morceaux[3]) { // un identifiant est donné : on cherche ce produit
+    const trouve = catalogue.find((p) => p.id === Number(morceaux[3]));
+    return trouve ? { statut: 200, corps: trouve } : { statut: 404, corps: { erreur: "Produit introuvable" } };
+  }
+
+  // sinon on renvoie la liste, avec un filtre optionnel ?note_min=4
+  let liste = catalogue;
+  if (parametres && parametres.startsWith("note_min=")) {
+    const min = Number(parametres.replace("note_min=", ""));
+    liste = catalogue.filter((p) => p.note >= min);
+  }
+  return { statut: 200, corps: liste };
+}
+
+document.getElementById("go").addEventListener("click", () => {
+  const reponse = repondre(document.getElementById("rt").value);
+  const texteStatut = reponse.statut === 200 ? "OK" : "Not Found";
+  document.getElementById("out").textContent =
+    "HTTP " + reponse.statut + " " + texteStatut + "\n\n" + JSON.stringify(reponse.corps, null, 2);
+});
+
+// ---------- 6. CONTACT : bouton "Copier mon email" ----------
+// Un lien mailto: ne marche que si une application mail est installée.
+// Ce bouton copie l'adresse pour pouvoir la coller n'importe où.
+document.getElementById("copier").addEventListener("click", () => {
+  const adresse = "mouftaouhanane@gmail.com";
+  navigator.clipboard.writeText(adresse)
+    .then(() => { document.getElementById("copier").textContent = "Email copié !"; })
+    .catch(() => { alert("Copie impossible. Mon email : " + adresse); });
+});
+</script>
+</body>
+</html>
